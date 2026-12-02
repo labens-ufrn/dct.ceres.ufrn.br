@@ -641,6 +641,13 @@ main {
   color: var(--text-primary);
 }
 
+.lab-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
 .lab-link {
   font-family: var(--font-mono);
   font-size: 0.76rem;
@@ -651,6 +658,37 @@ main {
 
 .lab-link:hover {
   color: var(--ufrn-blue-hover);
+}
+
+.dept-grid--hero {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.dept-subpanel h2,
+.dept-subpanel h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.dept-subpanel p {
+  margin: 0 0 0.85rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.dept-subpanel p:last-child {
+  margin-bottom: 0;
+}
+
+.dept-aside {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-button);
+  padding: 1.25rem;
 }
 
 .info-list {

@@ -17,7 +17,6 @@
     if (!btn) return;
 
     const isLight = theme === 'light';
-    btn.setAttribute('aria-pressed', String(isLight));
     btn.setAttribute(
       'aria-label',
       isLight ? 'Alternar para tema escuro' : 'Alternar para tema claro'

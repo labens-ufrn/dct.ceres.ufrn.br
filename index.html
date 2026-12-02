@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portal do servidor dct-server — Departamento de Computação e Tecnologia (DCT/CERES/UFRN): serviços disponíveis, projetos publicados e informações institucionais.">
-  <title>dct-server • Departamento de Computação e Tecnologia — CERES/UFRN</title>
+  <meta name="description" content="Portal do Departamento de Computação e Tecnologia (DCT/CERES/UFRN): informações institucionais, serviços disponíveis e projetos publicados no dct-server.">
+  <title>DCT • Departamento de Computação e Tecnologia — CERES/UFRN</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,18 +29,17 @@
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">DCT</span>
         <span class="brand-text">
-          <span class="brand-title">dct-server</span>
-          <span class="brand-subtitle">Departamento de Computação e Tecnologia • CERES/UFRN</span>
+          <span class="brand-title">DCT • CERES/UFRN</span>
+          <span class="brand-subtitle">Departamento de Computação e Tecnologia • dct.ceres.ufrn.br</span>
         </span>
       </a>
 
       <nav class="header-nav" aria-label="Navegação principal">
-        <a class="nav-link" href="#servidor">Servidor</a>
+        <a class="nav-link" href="#departamento">Departamento</a>
         <a class="nav-link" href="#servicos">Serviços</a>
         <a class="nav-link" href="#projetos">Projetos</a>
-        <a class="nav-link" href="#departamento">Departamento</a>
         <a class="nav-link" href="health.html">
-          <span>Saúde</span>
+          <span>Saúde do Servidor</span>
           <span class="nav-pill-soon">Em breve</span>
         </a>
 
@@ -60,26 +59,29 @@
 
   <main>
     <div class="container">
-      <!-- SEÇÃO 1: DESCRIÇÃO DO SERVIDOR -->
-      <section id="servidor" class="section" aria-labelledby="servidor-title">
+      <!-- SEÇÃO 1: DEPARTAMENTO DE COMPUTAÇÃO E TECNOLOGIA (DCT/CERES/UFRN) -->
+      <section id="departamento" class="section" aria-labelledby="dept-title">
         <div class="hero-card">
           <div class="hero-top">
             <div>
-              <span class="hero-kicker">dct.ceres.ufrn.br • Infraestrutura DCT/CERES</span>
-              <h1 id="servidor-title" class="hero-title">Servidor Institucional — dct-server</h1>
+              <span class="hero-kicker">DCT • CERES • UFRN — Campus Caicó-RN</span>
+              <h1 id="dept-title" class="hero-title">Departamento de Computação e Tecnologia</h1>
               <p class="hero-lead">
-                Ambiente de infraestrutura do <strong>Departamento de Computação e Tecnologia (DCT/CERES/UFRN)</strong>
-                dedicado à hospedagem de serviços compartilhados de apoio, aplicações em produção e ambientes de
-                homologação (<em>staging</em>) de projetos acadêmicos, de pesquisa e de extensão.
+                Portal institucional de serviços e projetos vinculados ao <strong>DCT/CERES/UFRN</strong>,
+                reunindo as iniciativas de ensino, pesquisa e extensão hospedadas no servidor <code>dct-server</code>.
               </p>
             </div>
-            <span class="status-badge status-badge--online" aria-label="Status do servidor: Operacional">
-              <span class="status-dot" aria-hidden="true"></span>
-              Operacional
-            </span>
           </div>
 
           <div class="hero-actions">
+            <a class="btn btn-accent" href="https://sigaa.ufrn.br/sigaa/public/departamento/portal.jsf?lc=pt_BR&amp;id=9726" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Portal do DCT no SIGAA
+            </a>
             <a class="btn btn-primary" href="#projetos">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="7" height="7" rx="1"></rect>
@@ -93,35 +95,83 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
               </svg>
-              Saúde do servidor (Health)
-            </a>
-            <a class="btn btn-accent" href="https://sigaa.ufrn.br/sigaa/public/departamento/portal.jsf?lc=pt_BR&amp;id=9726" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-              Portal do DCT no SIGAA
+              Servidor &amp; Saúde (dct-server)
             </a>
           </div>
 
-          <div class="server-meta-grid">
-            <div class="meta-item">
-              <span class="meta-label">Domínio</span>
-              <span class="meta-value">dct.ceres.ufrn.br</span>
+          <div class="dept-grid dept-grid--hero">
+            <div class="dept-subpanel">
+              <h2>Sobre o Departamento</h2>
+              <p>
+                O <strong>Departamento de Computação e Tecnologia (DCT)</strong> integra o
+                <strong>Centro de Ensino Superior do Seridó (CERES)</strong> da
+                <strong>Universidade Federal do Rio Grande do Norte (UFRN)</strong>, no Campus de Caicó-RN.
+              </p>
+              <p>
+                Criado oficialmente pela <strong>Resolução nº 012/15-CONSUNI</strong>, de 30 de junho de 2015, o DCT
+                concentra sua atuação nas áreas de Computação e Tecnologia da Informação, lecionando prioritariamente
+                componentes curriculares vinculados ao curso de <strong>Bacharelado em Sistemas de Informação (BSI)</strong>
+                e apoiando projetos de ensino, pesquisa e extensão na região do Seridó.
+              </p>
+
+              <div class="labs-list" aria-label="Laboratórios vinculados ao DCT">
+                <div class="lab-item">
+                  <span class="lab-name">LABENS — Lab. de Banco de Dados e Engenharia de Software</span>
+                  <span class="lab-links">
+                    <a class="lab-link" href="http://labens.dct.ufrn.br" target="_blank" rel="noopener noreferrer">labens.dct.ufrn.br</a>
+                    <a class="lab-link" href="https://labens-ufrn.github.io/" target="_blank" rel="noopener noreferrer">labens-ufrn.github.io</a>
+                  </span>
+                </div>
+                <div class="lab-item">
+                  <span class="lab-name">LABICAN — Lab. de Inteligência Computacional Aplicada a Negócios</span>
+                  <span class="lab-links">
+                    <a class="lab-link" href="https://labican-ufrn.github.io/" target="_blank" rel="noopener noreferrer">labican-ufrn.github.io</a>
+                  </span>
+                </div>
+                <div class="lab-item">
+                  <span class="lab-name">LabEPI — Lab. de Comunicação, Processamento e Análise da Informação</span>
+                  <span class="lab-links">
+                    <a class="lab-link" href="http://labepi.ufrn.br/" target="_blank" rel="noopener noreferrer">labepi.ufrn.br</a>
+                  </span>
+                </div>
+              </div>
             </div>
-            <div class="meta-item">
-              <span class="meta-label">Unidade</span>
-              <span class="meta-value">DCT • CERES • UFRN (Caicó-RN)</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Stack de Infraestrutura</span>
-              <span class="meta-value">Nginx + SSL • Docker • PG 18 • MongoDB</span>
-            </div>
-            <div class="meta-item">
-              <span class="meta-label">Monitoramento</span>
-              <span class="meta-value">Painel Health em evolução</span>
-            </div>
+
+            <aside class="dept-subpanel dept-aside" aria-label="Dados e links institucionais">
+              <h3>Dados Institucionais</h3>
+              <ul class="info-list">
+                <li>
+                  <span class="info-key">Instituição / Centro</span>
+                  <span class="info-val">UFRN • CERES — Campus Caicó/RN</span>
+                </li>
+                <li>
+                  <span class="info-key">Portal Oficial no SIGAA</span>
+                  <span class="info-val">
+                    <a href="https://sigaa.ufrn.br/sigaa/public/departamento/portal.jsf?lc=pt_BR&amp;id=9726" target="_blank" rel="noopener noreferrer">
+                      sigaa.ufrn.br (Portal do DCT — ID 9726)
+                    </a>
+                  </span>
+                </li>
+                <li>
+                  <span class="info-key">E-mail Institucional</span>
+                  <span class="info-val">
+                    <a href="mailto:dct.ufrn@gmail.com">dct.ufrn@gmail.com</a>
+                  </span>
+                </li>
+                <li>
+                  <span class="info-key">Organização no GitHub</span>
+                  <span class="info-val">
+                    <a href="https://github.com/labens-ufrn" target="_blank" rel="noopener noreferrer">github.com/labens-ufrn</a>
+                  </span>
+                </li>
+                <li>
+                  <span class="info-key">Infraestrutura</span>
+                  <span class="info-val">
+                    <a href="health.html">dct-server (dct.ceres.ufrn.br) &rarr;</a>
+                  </span>
+                </li>
+              </ul>
+            </aside>
           </div>
         </div>
       </section>
@@ -304,91 +354,6 @@
               <span class="card-cta">Acessar &rarr;</span>
             </div>
           </a>
-        </div>
-      </section>
-
-      <!-- SEÇÃO 4: DADOS DO DEPARTAMENTO -->
-      <section id="departamento" class="section" aria-labelledby="dept-title">
-        <div class="section-header">
-          <div>
-            <h2 id="dept-title" class="section-heading">
-              <span class="section-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18"></path>
-                  <path d="M5 21V7l8-4v18"></path>
-                  <path d="M19 21V11l-6-4"></path>
-                  <path d="M9 9v.01"></path>
-                  <path d="M9 12v.01"></path>
-                  <path d="M9 15v.01"></path>
-                  <path d="M9 18v.01"></path>
-                </svg>
-              </span>
-              Departamento de Computação e Tecnologia (DCT)
-            </h2>
-            <p class="section-desc">Informações institucionais, laboratórios vinculados e canais oficiais do DCT/CERES/UFRN.</p>
-          </div>
-        </div>
-
-        <div class="dept-grid">
-          <div class="panel">
-            <h3>Sobre o Departamento</h3>
-            <p>
-              O <strong>Departamento de Computação e Tecnologia (DCT)</strong> integra o
-              <strong>Centro de Ensino Superior do Seridó (CERES)</strong> da
-              <strong>Universidade Federal do Rio Grande do Norte (UFRN)</strong>, no Campus de Caicó-RN.
-            </p>
-            <p>
-              Criado oficialmente pela <strong>Resolução nº 012/15-CONSUNI</strong>, de 30 de junho de 2015, o DCT
-              concentra sua atuação nas áreas de Computação e Tecnologia da Informação, lecionando prioritariamente
-              componentes curriculares vinculados ao curso de <strong>Bacharelado em Sistemas de Informação (BSI)</strong>
-              e apoiando projetos de ensino, pesquisa e extensão na região do Seridó.
-            </p>
-
-            <div class="labs-list" aria-label="Laboratórios vinculados ao DCT">
-              <div class="lab-item">
-                <span class="lab-name">LABENS — Lab. de Banco de Dados e Engenharia de Software</span>
-                <a class="lab-link" href="https://labens-ufrn.github.io/" target="_blank" rel="noopener noreferrer">labens-ufrn.github.io</a>
-              </div>
-              <div class="lab-item">
-                <span class="lab-name">LABICAN — Lab. de Inteligência Computacional Aplicada a Negócios</span>
-                <a class="lab-link" href="https://labican-ufrn.github.io/" target="_blank" rel="noopener noreferrer">labican-ufrn.github.io</a>
-              </div>
-              <div class="lab-item">
-                <span class="lab-name">LabEPI — Lab. de Comunicação, Processamento e Análise da Informação</span>
-                <a class="lab-link" href="http://labepi.ufrn.br/" target="_blank" rel="noopener noreferrer">labepi.ufrn.br</a>
-              </div>
-            </div>
-          </div>
-
-          <aside class="panel" aria-label="Dados e links institucionais">
-            <h3>Dados Institucionais</h3>
-            <ul class="info-list">
-              <li>
-                <span class="info-key">Instituição / Centro</span>
-                <span class="info-val">UFRN • CERES — Campus Caicó/RN</span>
-              </li>
-              <li>
-                <span class="info-key">Portal Oficial no SIGAA</span>
-                <span class="info-val">
-                  <a href="https://sigaa.ufrn.br/sigaa/public/departamento/portal.jsf?lc=pt_BR&amp;id=9726" target="_blank" rel="noopener noreferrer">
-                    sigaa.ufrn.br (Portal do DCT — ID 9726)
-                  </a>
-                </span>
-              </li>
-              <li>
-                <span class="info-key">E-mail Institucional</span>
-                <span class="info-val">
-                  <a href="mailto:dct.ufrn@gmail.com">dct.ufrn@gmail.com</a>
-                </span>
-              </li>
-              <li>
-                <span class="info-key">Organização no GitHub</span>
-                <span class="info-val">
-                  <a href="https://github.com/labens-ufrn" target="_blank" rel="noopener noreferrer">github.com/labens-ufrn</a>
-                </span>
-              </li>
-            </ul>
-          </aside>
         </div>
       </section>
     </div>

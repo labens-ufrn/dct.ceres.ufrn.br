@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Saúde e monitoramento do servidor dct-server (DCT/CERES/UFRN) — página planejada para futura integração com telemetria em tempo real.">
-  <title>Saúde do Servidor (Health) • dct-server — DCT/CERES/UFRN</title>
+  <meta name="description" content="Servidor institucional dct-server e monitoramento de saúde (DCT/CERES/UFRN) — página planejada para futura integração com telemetria em tempo real.">
+  <title>Servidor &amp; Saúde (Health) • dct-server — DCT/CERES/UFRN</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,17 +29,17 @@
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">DCT</span>
         <span class="brand-text">
-          <span class="brand-title">dct-server</span>
-          <span class="brand-subtitle">Departamento de Computação e Tecnologia • CERES/UFRN</span>
+          <span class="brand-title">DCT • CERES/UFRN</span>
+          <span class="brand-subtitle">Departamento de Computação e Tecnologia • dct.ceres.ufrn.br</span>
         </span>
       </a>
 
       <nav class="header-nav" aria-label="Navegação principal">
-        <a class="nav-link" href="index.html">Início</a>
+        <a class="nav-link" href="index.html">Departamento</a>
         <a class="nav-link" href="index.html#servicos">Serviços</a>
         <a class="nav-link" href="index.html#projetos">Projetos</a>
         <a class="nav-link" href="health.html" aria-current="page">
-          <span>Saúde</span>
+          <span>Saúde do Servidor</span>
           <span class="nav-pill-soon">Em breve</span>
         </a>
 
@@ -59,30 +59,53 @@
 
   <main>
     <div class="container">
-      <section class="section" aria-labelledby="health-title">
+      <!-- SEÇÃO 1: SERVIDOR INSTITUCIONAL (MOVIDO PARA A TELA DE SAÚDE) -->
+      <section id="servidor" class="section" aria-labelledby="servidor-title">
         <div class="hero-card">
           <div class="hero-top">
             <div>
-              <span class="hero-kicker">dct-server • Monitoramento &amp; Telemetria</span>
-              <h1 id="health-title" class="hero-title">Saúde do Servidor (Health)</h1>
+              <span class="hero-kicker">dct.ceres.ufrn.br • Infraestrutura DCT/CERES</span>
+              <h1 id="servidor-title" class="hero-title">Servidor Institucional — dct-server</h1>
               <p class="hero-lead">
-                Esta página está reservada para o painel de monitoramento em tempo real do <code>dct-server</code>,
-                que será integrado na próxima fase quando o portal evoluir de site estático para sistema conectado
-                a uma API de métricas e verificação de disponibilidade dos serviços.
+                Ambiente de infraestrutura do <strong>Departamento de Computação e Tecnologia (DCT/CERES/UFRN)</strong>
+                dedicado à hospedagem de serviços compartilhados de apoio, aplicações em produção e ambientes de
+                homologação (<em>staging</em>) de projetos acadêmicos, de pesquisa e de extensão.
               </p>
             </div>
-            <span class="status-badge status-badge--planned">
+            <span class="status-badge status-badge--online" aria-label="Status do servidor: Operacional">
               <span class="status-dot" aria-hidden="true"></span>
-              Em planejamento
+              Operacional
             </span>
           </div>
 
           <div class="hero-actions">
             <a class="btn btn-primary" href="index.html">&larr; Voltar para a página inicial</a>
+            <a class="btn btn-outline" href="index.html#servicos">Serviços disponíveis</a>
+            <a class="btn btn-outline" href="index.html#projetos">Projetos publicados</a>
+          </div>
+
+          <div class="server-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Domínio</span>
+              <span class="meta-value">dct.ceres.ufrn.br</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Unidade</span>
+              <span class="meta-value">DCT • CERES • UFRN (Caicó-RN)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Stack de Infraestrutura</span>
+              <span class="meta-value">Nginx + SSL • Docker • PG 18 • MongoDB</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Monitoramento</span>
+              <span class="meta-value">Painel Health em planejamento</span>
+            </div>
           </div>
         </div>
       </section>
 
+      <!-- SEÇÃO 2: MÉTRICAS PREVISTAS (FASE FUTURA) -->
       <section class="section" aria-labelledby="metrics-title">
         <div class="section-header">
           <div>
@@ -92,10 +115,16 @@
                   <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
                 </svg>
               </span>
-              Métricas Previstas
+              Saúde do Servidor — Métricas Previstas
             </h2>
-            <p class="section-desc">Indicadores que serão populados automaticamente via endpoint de telemetria na próxima etapa.</p>
+            <p class="section-desc">
+              Indicadores que serão populados automaticamente via API de telemetria quando esta página evoluir para sistema (com definição futura de visibilidade pública e área privada).
+            </p>
           </div>
+          <span class="status-badge status-badge--planned">
+            <span class="status-dot" aria-hidden="true"></span>
+            Em planejamento
+          </span>
         </div>
 
         <div class="metrics-grid">
@@ -143,7 +172,7 @@
     <div class="container footer-inner">
       <span>DCT/CERES/UFRN &bull; Servidor <code>dct.ceres.ufrn.br</code></span>
       <div class="footer-links">
-        <a href="index.html">Início</a>
+        <a href="index.html">Departamento</a>
         <a href="https://sigaa.ufrn.br/sigaa/public/departamento/portal.jsf?lc=pt_BR&amp;id=9726" target="_blank" rel="noopener noreferrer">SIGAA DCT</a>
         <a href="https://github.com/labens-ufrn/dct.ceres.ufrn.br" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
