@@ -1,34 +1,74 @@
+/*
+ * Design Tokens — Padrão Institucional UFRN (DCT/CERES)
+ * Baseado no Manual de Identidade Visual da UFRN + Regra 60-30-10
+ * Suporta temas Claro (institucional) e Escuro (dashboard) via [data-theme]
+ */
+
 :root {
-  /* 60% - Dominante (Dark Mode padrão para dashboard) */
-  --color-bg-canvas: #0a0f1c;
-  --color-bg-surface: #111827;
-  --color-border-subtle: #1e293b;
+  /* 30% — Identidade Institucional UFRN (constantes de marca) */
+  --ufrn-blue-primary: #164194;
+  --ufrn-blue-hover: #1e52b5;
+  --ufrn-blue-deep: #0f2f6d;
+  --ufrn-blue-subtle: rgba(22, 65, 148, 0.12);
 
-  /* 60% - Dominante (Variantes Light Mode) */
-  --color-bg-canvas-light: #f8fafc;
-  --color-bg-surface-light: #ffffff;
-  --color-border-subtle-light: #e2e8f0;
+  /* 10% — Destaque e Semântica UFRN */
+  --ufrn-yellow-accent: #ffcc00;
+  --ufrn-yellow-hover: #e6b800;
+  --ufrn-yellow-text: #0a0f1c;
+  --ufrn-green-status: #009d43;
+  --ufrn-green-subtle: rgba(0, 157, 67, 0.14);
+  --ufrn-brown-detail: #8e6b29;
+  --status-danger: #dc2626;
+  --status-danger-subtle: rgba(220, 38, 38, 0.14);
 
-  /* 30% - Secundária (UFRN Oficial) */
-  --color-brand-primary: #164194;
-  --color-brand-hover: #1e52b5;
-  --color-brand-subtle: rgba(22, 65, 148, 0.1);
-  --color-text-primary: #f8fafc;
-  --color-text-secondary: #94a3b8;
-  --color-text-primary-light: #0f172a;
-  --color-text-secondary-light: #475569;
+  /* Tipografia */
+  --font-sans: 'Inter', 'Liberation Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* 10% - Destaque e Status (UFRN Oficial) */
-  --color-accent-yellow: #ffcc00;
-  --color-accent-yellow-text: #0a0f1c;
-  --color-brand-brown: #8e6b29;
-  --color-status-online: #009d43;
-  --color-status-offline: #dc2626;
-
-  /* Tipografia e Espaçamento */
-  --font-sans: 'Inter', 'Liberation Sans', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
-  --radius-card: 0.75rem;
-  --radius-button: 0.5rem;
+  /* Espaçamento e Formas */
+  --container-max: 1200px;
+  --radius-card: 12px;
+  --radius-button: 8px;
   --radius-pill: 9999px;
+  --transition-fast: 180ms ease;
+
+  /* 60% — Dominante (Padrão: Dark Mode) */
+  --bg-canvas: #0a0f1c;
+  --bg-surface: #111827;
+  --bg-surface-elevated: #162033;
+  --border-subtle: #1e293b;
+  --border-strong: #2c3e5a;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --header-bg: rgba(10, 15, 28, 0.88);
+  --header-accent-border: var(--ufrn-blue-primary);
+  --badge-staging-bg: rgba(30, 82, 181, 0.2);
+  --badge-staging-text: #93c5fd;
+  --badge-staging-border: rgba(59, 130, 246, 0.35);
+  --badge-online-text: #4ade80;
+  --badge-online-border: rgba(0, 157, 67, 0.4);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-card-hover: 0 10px 28px -10px rgba(0, 0, 0, 0.55);
+}
+
+/* 60% — Dominante (Light Mode Institucional) */
+:root[data-theme='light'] {
+  --bg-canvas: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --header-bg: rgba(255, 255, 255, 0.92);
+  --header-accent-border: var(--ufrn-blue-primary);
+  --badge-staging-bg: rgba(22, 65, 148, 0.1);
+  --badge-staging-text: #164194;
+  --badge-staging-border: rgba(22, 65, 148, 0.25);
+  --badge-online-text: #007a34;
+  --badge-online-border: rgba(0, 157, 67, 0.35);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-card-hover: 0 10px 24px -10px rgba(22, 65, 148, 0.16);
 }
