@@ -4,20 +4,20 @@ Portal institucional do servidor **`dct-server`** e do **Departamento de Computa
 
 ## Escopo Atual
 
-- Descrição do servidor `dct-server` (`dct.ceres.ufrn.br`)
+- Informações institucionais do **Departamento de Computação e Tecnologia (DCT/CERES/UFRN)** em destaque na home, com laboratórios vinculados (**LABENS**, **LABICAN**, **LabEPI**) e link oficial no SIGAA
 - Catálogo inicial de serviços disponíveis (**pgAdmin 4**, **Mattermost**)
 - Catálogo inicial de projetos publicados (**Casulo — Produção**, **BaObAH — Staging**, **Sertanus — Staging**)
-- Informações institucionais do DCT/CERES/UFRN, laboratórios vinculados e link oficial no SIGAA
 - Alternância entre **Tema Escuro** (dashboard) e **Tema Claro** (institucional), baseada no Manual de Identidade Visual da UFRN e na Regra 60-30-10 ([`DESIGN.md`](./DESIGN.md))
-- Página dedicada [`health.html`](./health.html) reservada para o futuro painel de saúde do servidor em tempo real
+- Página dedicada [`health.html`](./health.html) com descrição do servidor `dct-server` e espaço reservado para o futuro painel de saúde em tempo real
 
 ## Estrutura
 
 ```text
 dct.ceres.ufrn.br/
 ├── DESIGN.md           # Design System (UFRN + Regra 60-30-10)
-├── index.html          # Página inicial (servidor, serviços, projetos e DCT)
-├── health.html         # Página dedicada futura de Saúde do Servidor
+├── HANDOFF.md          # Estado atual da transição de sessão e pendências
+├── index.html          # Página inicial (DCT, serviços e projetos publicados)
+├── health.html         # Servidor institucional (dct-server) e futura tela de Saúde
 ├── styles/
 │   ├── tokens.css      # Tokens CSS (Dark & Light Mode)
 │   └── main.css        # Layout e componentes
