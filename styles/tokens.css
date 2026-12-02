@@ -1,0 +1,34 @@
+:root {
+  /* 60% - Dominante (Dark Mode padrão para dashboard) */
+  --color-bg-canvas: #0a0f1c;
+  --color-bg-surface: #111827;
+  --color-border-subtle: #1e293b;
+
+  /* 60% - Dominante (Variantes Light Mode) */
+  --color-bg-canvas-light: #f8fafc;
+  --color-bg-surface-light: #ffffff;
+  --color-border-subtle-light: #e2e8f0;
+
+  /* 30% - Secundária (UFRN Oficial) */
+  --color-brand-primary: #164194;
+  --color-brand-hover: #1e52b5;
+  --color-brand-subtle: rgba(22, 65, 148, 0.1);
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-primary-light: #0f172a;
+  --color-text-secondary-light: #475569;
+
+  /* 10% - Destaque e Status (UFRN Oficial) */
+  --color-accent-yellow: #ffcc00;
+  --color-accent-yellow-text: #0a0f1c;
+  --color-brand-brown: #8e6b29;
+  --color-status-online: #009d43;
+  --color-status-offline: #dc2626;
+
+  /* Tipografia e Espaçamento */
+  --font-sans: 'Inter', 'Liberation Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+  --radius-pill: 9999px;
+}
